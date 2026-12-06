@@ -1,1 +1,7 @@
-// user.js code goes in here
+console.log(localStorage.getItem("id"))
+
+async function main(){
+   const id = localStorage.getItem("id");
+   const posts = (await fetch(`https://jsonplaceholder.typicode.com/posts?userId=${id}`)).json()
+
+}
